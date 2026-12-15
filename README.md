@@ -2,7 +2,7 @@
 
 DAT mods for use with XIPivot that change in game character create head models to the actual character creation head models from the creator menu for Final Fantasy 11.
 
-<img width="3835" height="2160" alt="The Gang" src="https://github.com/user-attachments/assets/f06d568b-6d3b-40dd-8ca1-f126e92d5540" />
+<img width="3840" height="2160" alt="The Gang" src="https://github.com/user-attachments/assets/a6ddd5cb-3b87-43ce-acf7-7eaec72fd880" />
 
 <img width="2326" height="1429" alt="Untitled" src="https://github.com/user-attachments/assets/466d7f67-dc62-4356-9e81-d25a2af8ca13" />
 
