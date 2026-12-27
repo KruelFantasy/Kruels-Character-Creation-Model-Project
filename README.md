@@ -1,6 +1,6 @@
 # Kruel's Character Creation Model Project
 
-DAT mods for use with XIPivot that change in game character create head models to the actual character creation head models from the creator menu for Final Fantasy 11.
+DAT mods for use with XIPivot that change in game character create head models to the actual character creation head models from the creator menu for Final Fantasy 11. (many things in this readme need to be edited/changed, also, the project has went far past my plans laid out in this readme now, I don't really plan on updating here now until it's finished then I'll use this to point to the mod at Nexusmods)
 
 <img width="3837" height="2113" alt="The Gang" src="https://github.com/user-attachments/assets/f773a5bc-894f-43a1-a109-f5e569fac7c9" />
 
